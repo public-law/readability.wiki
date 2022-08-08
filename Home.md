@@ -1,7 +1,7 @@
 # Notes on determining "known words"
 
-"schooling" and "workshop[s]" are easy words according to the text but
-are not in easy_words.py. Checking with the book, it's the same as the python file:
+**Schooling** and **workshop** are easy words according to the text but
+are not in `easy_words.py`. Checking with the book, it's the same as the python file:
 
 "schooling" is not in the easy words list on p. 26. "school" is, though.
 "workshop" is not in the list (p. 29). "work" is. (?)
